@@ -27,5 +27,3 @@
 ### 🏅**Algorithm**
 
 [![Solved.ac 프로필](https://mazassumnida.wtf/api/v2/generate_badge?boj=han_hoon)](https://solved.ac/han_hoon)
-
-# 감사합니다 ❤️
